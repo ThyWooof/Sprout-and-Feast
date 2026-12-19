@@ -1,0 +1,24 @@
+# Godot
+game/.godot/
+game/android/
+game/tmp/
+
+# Third-party licensed assets — local only, do not redistribute
+/game/assets/*
+!/game/assets/README.md
+/website/assets/*
+!/website/assets/README.md
+
+# Builds / exports — downloads live on itch.io or GitHub Releases
+/builds/
+*.apk
+*.aab
+*.zip
+
+# Website / JavaScript
+website/node_modules/
+website/.env
+
+# OS noise
+.DS_Store
+Thumbs.db
