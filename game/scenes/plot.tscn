@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bixxpsaic1muo"]
+
+[ext_resource type="Script" uid="uid://5pjgcofcncus" path="res://scripts/plot.gd" id="1_cyvgl"]
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="1_syd1t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4aikj"]
+size = Vector2(128, 128)
+
+[node name="Plot" type="Area2D" unique_id=612384898]
+script = ExtResource("1_cyvgl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1340667884]
+texture = ExtResource("1_syd1t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1002111804]
+shape = SubResource("RectangleShape2D_4aikj")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

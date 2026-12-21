@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dj0nkf3duuglg"]
+
+[ext_resource type="PackedScene" uid="uid://bixxpsaic1muo" path="res://scenes/plot.tscn" id="1_o03py"]
+
+[node name="Farm" type="Node2D" unique_id=159411921]
+
+[node name="Plot" parent="." unique_id=612384898 instance=ExtResource("1_o03py")]
+position = Vector2(341, 251)
+
+[node name="Plot2" parent="." unique_id=338520053 instance=ExtResource("1_o03py")]
+position = Vector2(344, 466)
+
+[node name="Plot3" parent="." unique_id=1878408195 instance=ExtResource("1_o03py")]
+position = Vector2(576, 250)
+
+[node name="Plot4" parent="." unique_id=202716696 instance=ExtResource("1_o03py")]
+position = Vector2(576, 466)
