@@ -1,17 +1,23 @@
 [gd_scene format=3 uid="uid://dj0nkf3duuglg"]
 
+[ext_resource type="Script" uid="uid://dpkstaf37loxv" path="res://scripts/farm.gd" id="1_kjpqf"]
 [ext_resource type="PackedScene" uid="uid://bixxpsaic1muo" path="res://scenes/plot.tscn" id="1_o03py"]
+[ext_resource type="PackedScene" uid="uid://b28arnq1wr3m6" path="res://scenes/player.tscn" id="3_jjgid"]
 
 [node name="Farm" type="Node2D" unique_id=159411921]
+script = ExtResource("1_kjpqf")
+
+[node name="Player" parent="." unique_id=186586351 instance=ExtResource("3_jjgid")]
+position = Vector2(560, 156)
 
 [node name="Plot" parent="." unique_id=612384898 instance=ExtResource("1_o03py")]
-position = Vector2(341, 251)
+position = Vector2(270, 251)
 
 [node name="Plot2" parent="." unique_id=338520053 instance=ExtResource("1_o03py")]
-position = Vector2(344, 466)
+position = Vector2(273, 466)
 
 [node name="Plot3" parent="." unique_id=1878408195 instance=ExtResource("1_o03py")]
-position = Vector2(576, 250)
+position = Vector2(859, 250)
 
 [node name="Plot4" parent="." unique_id=202716696 instance=ExtResource("1_o03py")]
-position = Vector2(576, 466)
+position = Vector2(859, 466)
